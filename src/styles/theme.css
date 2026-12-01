@@ -1,0 +1,280 @@
+.opening {
+  justify-content: center;
+  background: var(--forest);
+}
+
+.opening__content {
+  width: min(100%, 520px);
+  margin: auto;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.opening__ganesha {
+  width: clamp(170px, 22vw, 250px);
+  max-width: min(76vw, 250px);
+  height: auto;
+  margin: 0 auto 0.15rem;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.opening__blessing {
+  color: var(--ivory);
+  font-family: var(--serif);
+}
+
+.invitation {
+  background: var(--ivory);
+}
+
+.site-nav {
+  background: rgba(248, 244, 232, 0.94);
+  border-bottom-color: var(--line);
+  backdrop-filter: blur(14px);
+}
+
+.site-nav__brand,
+.site-nav__links a {
+  color: var(--forest);
+}
+
+.hero,
+.save-date,
+.blessing,
+.message,
+.couple,
+.countdown,
+.venues,
+.reception,
+.invitation-actions,
+.final {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero {
+  background:
+    linear-gradient(120deg, rgba(18, 60, 42, 0.04), transparent 55%);
+}
+
+.hero__title,
+.hero__date,
+.couple h3,
+.reception strong {
+  color: var(--forest);
+}
+
+.hero__chapter,
+.save-date,
+.blessing,
+.message,
+.couple,
+.reception,
+.final {
+  color: var(--ink);
+}
+
+.muhurtam {
+  background: var(--forest);
+  color: var(--warm-white);
+}
+
+.muhurtam .eyebrow,
+.muhurtam h2,
+.muhurtam__date,
+.muhurtam__venue,
+.muhurtam__quote {
+  color: var(--warm-white);
+}
+
+.muhurtam .mandala {
+  border-color: rgba(199, 164, 93, 0.38);
+}
+
+.countdown {
+  background: var(--warm-white);
+}
+
+.countdown__unit {
+  border-color: var(--line);
+}
+
+.countdown__value {
+  color: var(--forest);
+}
+
+.reception {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.45fr) 1fr;
+  align-items: center;
+  min-height: 360px;
+  background: var(--forest);
+  color: var(--warm-white);
+}
+
+.reception__date {
+  color: rgba(199, 164, 93, 0.22);
+  font-family: var(--serif);
+  font-size: clamp(8rem, 22vw, 15rem);
+  line-height: 0.8;
+  text-align: center;
+}
+
+.reception h2,
+.reception strong,
+.reception .eyebrow,
+.reception p {
+  color: var(--warm-white);
+}
+
+.dinner {
+  padding-block: clamp(4rem, 8vw, 6rem);
+  background: #edf1e7;
+  color: var(--forest);
+  text-align: center;
+}
+
+.dinner h2 {
+  margin-bottom: 0.8rem;
+  color: var(--forest);
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+}
+
+.dinner strong {
+  display: block;
+  margin-bottom: 0.65rem;
+  color: var(--emerald);
+  font-family: var(--serif);
+  font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+}
+
+.dinner p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.couple__names {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(1.5rem, 7vw, 6rem);
+  text-align: center;
+}
+
+.couple__names article:first-child {
+  text-align: right;
+}
+
+.couple__names article:last-child {
+  text-align: left;
+}
+
+.couple__names h3 {
+  margin: 0.25rem 0 0.8rem;
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  line-height: 1;
+}
+
+.music-player {
+  position: fixed;
+  z-index: 30;
+  right: 1rem;
+  bottom: 1rem;
+}
+
+.music-player button {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  background: var(--forest);
+  color: var(--warm-white);
+  padding: 0.55rem 0.8rem;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(18, 60, 42, 0.18);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+}
+
+.final {
+  background: var(--forest);
+  color: var(--warm-white);
+  text-align: center;
+}
+
+.final h2,
+.final__love,
+.final__lead,
+.final__save {
+  color: var(--warm-white);
+}
+
+.opening__blessing,
+.opening__ganesha,
+.opening__button {
+  position: relative;
+  z-index: 2;
+}
+
+.opening__button {
+  background: var(--ivory);
+}
+
+.open-invitation,
+.open-invitation:hover,
+.open-invitation:active,
+.open-invitation:focus-visible {
+  pointer-events: auto;
+  opacity: 1;
+  cursor: pointer;
+}
+
+.open-invitation {
+  color: #000;
+  transition: color 300ms ease, border-color 300ms ease, background-color 300ms ease, transform 300ms ease;
+}
+
+.open-invitation:hover {
+  color: var(--gold);
+}
+
+@media (max-width: 700px) {
+  .opening__ganesha {
+    width: clamp(160px, 52vw, 210px);
+    max-height: 40svh;
+  }
+
+  .couple__names {
+    grid-template-columns: 1fr;
+  }
+
+  .couple__names article:first-child,
+  .couple__names article:last-child {
+    text-align: center;
+  }
+
+  .reception {
+    grid-template-columns: 1fr;
+    min-height: 420px;
+    text-align: center;
+  }
+
+  .reception__date {
+    font-size: 8rem;
+  }
+
+  .music-player button span {
+    display: none;
+  }
+
+  .music-player button {
+    width: 44px;
+    justify-content: center;
+    padding: 0;
+  }
+}

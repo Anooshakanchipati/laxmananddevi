@@ -1,0 +1,27 @@
+:root {
+  --ivory: #f8f4e8;
+  --forest: #123c2a;
+  --emerald: #1f6b4f;
+  --sage: #a8bda9;
+  --gold: #c7a45d;
+  --ink: #20251f;
+  --warm-white: #fffdf8;
+  --muted: #697267;
+  --line: rgba(18, 60, 42, 0.16);
+  --maroon: var(--forest);
+  --brown: var(--ink);
+  --muted-brown: var(--muted);
+  --serif: 'Cormorant Garamond', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --sans: 'DM Sans', 'Segoe UI', sans-serif;
+  --telugu: 'Noto Serif Telugu', 'Nirmala UI', 'Noto Sans Telugu', serif;
+  --content-width: 1160px;
+  --page-gutter: clamp(1.25rem, 5vw, 5.5rem);
+
+  font-family: var(--sans);
+  color: var(--brown);
+  background: var(--ivory);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
